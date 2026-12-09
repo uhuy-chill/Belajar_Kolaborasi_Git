@@ -1,4 +1,7 @@
+HEAD
 Belajar Git Source Control - Branch Master
+Belajar Git Source Control - Branch Uji Konflik
+
 Nama Lengkap Kamu : Hasan Fathul Huda
 
 Saya senang belajar Git Source Control di Gamelab Indonesia
